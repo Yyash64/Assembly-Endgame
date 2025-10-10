@@ -46,8 +46,8 @@ npm install
 
 # Start the development server
 npm run dev
-
-🚀 Future Improvements
+---
+## 🚀 Future Improvements
 
 🎉 Add Confetti animation when the player wins
 
