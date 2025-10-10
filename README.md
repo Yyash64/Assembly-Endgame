@@ -48,25 +48,7 @@ npm install
 npm run dev
 ```
 ---
-## 🚀 Future Improvements
-
-🎉 Add Confetti animation when the player wins
-
-🔁 Implement New Game button functionality to reset the game
-
-🌐 Integrate multiple difficulty levels or random word selection
-
-🎵 Add sound effects for correct and wrong guesses
-
-🖼️ Include images or animations for a more engaging interface
-
-🏆 Show scoreboard or attempt history
-
-📷 Preview
-
-Coming soon – Screenshot or GIF of gameplay.
 
 💡 Author
 
 Yash Tomar
-🎮 GitHub Profile
